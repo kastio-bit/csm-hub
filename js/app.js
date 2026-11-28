@@ -55,7 +55,7 @@ function viewAuth(mode) {
     const res = signup
       ? await sb.auth.signUp({ email, password, options: { data: { display_name: f.get('name').trim() } } })
       : await sb.auth.signInWithPassword({ email, password });
-    if (res.error) return say(m, signup ? 'تعذر إرسال الطلب. تحقق من البيانات أو جرّب بريداً آخر.' : 'البريد أو كلمة المرور غير صحيحة.', true);
+    if (res.error) return say(m, signup ? 'تعذر إرسال الطلب: ' + res.error.message + '' : 'البريد أو كلمة المرور غير صحيحة.', true);
     if (!res.data.session) return say(m, 'تحقق من بريدك الإلكتروني لتأكيد الحساب، ثم سجّل الدخول.');
     boot();
   };
