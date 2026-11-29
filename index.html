@@ -4,20 +4,95 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="theme-color" content="#050810">
-    <title>CSM HUB | Student Community</title>
+
+    <title>CSM HUB | Student Network</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;800;900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
     <link rel="stylesheet" href="css/style.css">
 </head>
+
 <body>
 
-    <main id="app">
-        <section class="hero">
-            <div class="system-label">CSM NETWORK // ONLINE</div>
-            <h1>CSM <span>HUB</span></h1>
-            <p>CONNECT. LEARN. BUILD.</p>
-            <div class="status">INITIALIZING SYSTEM...</div>
+    <canvas id="matrix"></canvas>
+
+    <div class="background-grid"></div>
+    <div class="scanlines"></div>
+
+    <main>
+
+        <section class="launch-screen" id="launch-screen">
+
+            <div class="top-bar">
+                <span>CSM NETWORK</span>
+                <span class="online-status">
+                    <i></i> SYSTEM ONLINE
+                </span>
+            </div>
+
+            <div class="launch-content">
+
+                <div class="logo-container">
+    <div class="logo-ring"></div>
+    <img
+        src="assets/college-logo.png"
+        alt="College Logo"
+        class="college-logo"
+    >
+    <div class="scan-beam"></div>
+</div>
+
+                <div class="system-label">
+                    <span>ESTABLISHING CONNECTION</span>
+                </div>
+
+                <h1 class="main-title">
+                    <span>CSM</span> HUB
+                </h1>
+
+                <p class="tagline">
+                    CONNECT <b>//</b> LEARN <b>//</b> BUILD
+                </p>
+
+                <div class="terminal">
+                    <div class="terminal-header">
+                        <span>CSM_TERMINAL</span>
+                        <span>V1.0.0</span>
+                    </div>
+
+                    <div id="terminal-text">
+                        INITIALIZING NETWORK...
+                    </div>
+                </div>
+
+                <button id="enter-button" class="enter-button">
+                    <span>ENTER THE HUB</span>
+                    <span class="button-arrow">→</span>
+                </button>
+
+            </div>
+
+            <div class="bottom-bar">
+                <span>INDEPENDENT STUDENT PLATFORM</span>
+                <span>CSM HUB © 2026</span>
+            </div>
+
         </section>
+
+        <section class="home-screen" id="home-screen">
+            <div class="home-content">
+                <span class="system-label">CONNECTION ESTABLISHED</span>
+                <h2>WELCOME TO <span>CSM HUB</span></h2>
+                <p>Your student network starts here.</p>
+            </div>
+        </section>
+
     </main>
 
-    <script src="js/app.js"></script>
+    <script src="js/app.js?v=99"></script>
+
 </body>
 </html>
